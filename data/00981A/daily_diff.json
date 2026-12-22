@@ -1,362 +1,376 @@
 {
-  "updateDate": "2026-12-21",
+  "updateDate": "2026-12-22",
   "holdings": [
     {
       "code": "2330",
       "name": "台積電",
       "sharesToday": 20216.0,
       "sharesDiff": 0.0,
-      "amountToday": 44374120000.0
-    },
-    {
-      "code": "2383",
-      "name": "台光電",
-      "sharesToday": 5432.0,
-      "sharesDiff": 0.0,
-      "amountToday": 20234200000.0
+      "amountToday": 43363320000.0
     },
     {
       "code": "3017",
       "name": "奇鋐",
       "sharesToday": 7732.0,
       "sharesDiff": 0.0,
-      "amountToday": 19214020000.0
+      "amountToday": 18131540000.0
     },
     {
       "code": "2454",
       "name": "聯發科",
       "sharesToday": 4793.0,
       "sharesDiff": 0.0,
-      "amountToday": 18357190000.0
+      "amountToday": 17877890000.0
     },
     {
-      "code": "2345",
-      "name": "智邦",
-      "sharesToday": 8443.0,
-      "sharesDiff": 0.0,
-      "amountToday": 15535120000.0
+      "code": "2383",
+      "name": "台光電",
+      "sharesToday": 4959.0,
+      "sharesDiff": -473.0,
+      "amountToday": 16811010000.0
     },
     {
       "code": "3711",
       "name": "日月光投控",
       "sharesToday": 27417.0,
       "sharesDiff": 0.0,
-      "amountToday": 15024516000.0
+      "amountToday": 14531010000.0
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "sharesToday": 8212.0,
+      "sharesDiff": -231.0,
+      "amountToday": 13631920000.0
     },
     {
       "code": "3653",
       "name": "健策",
       "sharesToday": 2689.0,
       "sharesDiff": 0.0,
-      "amountToday": 14036580000.0
+      "amountToday": 13297105000.0
     },
     {
       "code": "3037",
       "name": "欣興",
       "sharesToday": 20843.0,
       "sharesDiff": 0.0,
-      "amountToday": 13568793000.0
+      "amountToday": 12213998000.0
     },
     {
       "code": "6223",
       "name": "旺矽",
       "sharesToday": 2813.0,
       "sharesDiff": 0.0,
-      "amountToday": 9747045000.0
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "sharesToday": 8106.0,
-      "sharesDiff": 0.0,
-      "amountToday": 8997660000.0
+      "amountToday": 9268835000.0
     },
     {
       "code": "3443",
       "name": "創意",
       "sharesToday": 1288.0,
       "sharesDiff": 0.0,
-      "amountToday": 8758400000.0
+      "amountToday": 8629600000.0
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "sharesToday": 8106.0,
+      "sharesDiff": 0.0,
+      "amountToday": 8592360000.0
     },
     {
       "code": "2327",
       "name": "國巨*",
       "sharesToday": 23519.0,
       "sharesDiff": 0.0,
-      "amountToday": 8349245000.0
+      "amountToday": 7984700500.0
     },
     {
       "code": "6669",
       "name": "緯穎",
       "sharesToday": 3897.561,
-      "sharesDiff": 323.0,
-      "amountToday": 6528414675.0
+      "sharesDiff": 0.0,
+      "amountToday": 6333536625.0
     },
     {
       "code": "2368",
       "name": "金像電",
       "sharesToday": 9220.0,
       "sharesDiff": 0.0,
-      "amountToday": 6122080000.0
+      "amountToday": 5956120000.0
     },
     {
       "code": "3665",
       "name": "貿聯-KY",
       "sharesToday": 4539.848,
       "sharesDiff": 0.0,
-      "amountToday": 5947200880.0
-    },
-    {
-      "code": "2303",
-      "name": "聯電",
-      "sharesToday": 60392.0,
-      "sharesDiff": 0.0,
-      "amountToday": 5350731200.0
+      "amountToday": 5742907720.0
     },
     {
       "code": "6274",
       "name": "台燿",
       "sharesToday": 7342.0,
       "sharesDiff": 0.0,
-      "amountToday": 4324438000.0
+      "amountToday": 4148230000.0
     },
     {
-      "code": "6805",
-      "name": "富世達",
-      "sharesToday": 1877.0,
-      "sharesDiff": 0.0,
-      "amountToday": 2552720000.0
+      "code": "2303",
+      "name": "聯電",
+      "sharesToday": 44024.0,
+      "sharesDiff": -16368.0,
+      "amountToday": 3781661600.0
     },
     {
       "code": "5274",
       "name": "信驊",
       "sharesToday": 206.9,
       "sharesDiff": 0.0,
-      "amountToday": 2459006500.0
+      "amountToday": 2441420000.0
+    },
+    {
+      "code": "6805",
+      "name": "富世達",
+      "sharesToday": 1877.0,
+      "sharesDiff": 0.0,
+      "amountToday": 2308710000.0
     },
     {
       "code": "2449",
       "name": "京元電子",
       "sharesToday": 7956.45,
       "sharesDiff": 0.0,
-      "amountToday": 1400335200.0
+      "amountToday": 1352596500.0
     },
     {
       "code": "8996",
       "name": "高力",
       "sharesToday": 981.0,
       "sharesDiff": 0.0,
-      "amountToday": 1368495000.0
+      "amountToday": 1236060000.0
     },
     {
       "code": "3533",
       "name": "嘉澤",
       "sharesToday": 667.0,
       "sharesDiff": 0.0,
-      "amountToday": 1203935000.0
+      "amountToday": 1210605000.0
     },
     {
       "code": "2317",
       "name": "鴻海",
       "sharesToday": 4637.0,
       "sharesDiff": 0.0,
-      "amountToday": 1057236000.0
+      "amountToday": 1045643500.0
     },
     {
       "code": "6510",
       "name": "精測",
       "sharesToday": 482.0,
       "sharesDiff": 0.0,
-      "amountToday": 964000000.0
+      "amountToday": 918210000.0
+    },
+    {
+      "code": "6271",
+      "name": "同欣電",
+      "sharesToday": 4010.0,
+      "sharesDiff": 500.0,
+      "amountToday": 876185000.0
     },
     {
       "code": "2618",
       "name": "長榮航",
       "sharesToday": 16951.0,
-      "sharesDiff": 3000.0,
-      "amountToday": 807715150.0
-    },
-    {
-      "code": "6271",
-      "name": "同欣電",
-      "sharesToday": 3510.0,
       "sharesDiff": 0.0,
-      "amountToday": 717795000.0
-    },
-    {
-      "code": "3264",
-      "name": "欣銓",
-      "sharesToday": 3460.0,
-      "sharesDiff": 0.0,
-      "amountToday": 527650000.0
+      "amountToday": 792459250.0
     },
     {
       "code": "2891",
       "name": "中信金",
       "sharesToday": 9355.0,
       "sharesDiff": 0.0,
-      "amountToday": 517331500.0
+      "amountToday": 515460500.0
+    },
+    {
+      "code": "3264",
+      "name": "欣銓",
+      "sharesToday": 3114.0,
+      "sharesDiff": -346.0,
+      "amountToday": 460872000.0
     },
     {
       "code": "6278",
       "name": "台表科",
       "sharesToday": 2332.0,
       "sharesDiff": 0.0,
-      "amountToday": 396440000.0
+      "amountToday": 403436000.0
     },
     {
       "code": "6191",
       "name": "精成科",
       "sharesToday": 3921.0,
       "sharesDiff": 0.0,
-      "amountToday": 291722400.0
+      "amountToday": 294467100.0
+    },
+    {
+      "code": "1590",
+      "name": "亞德客-KY",
+      "sharesToday": 208.0,
+      "sharesDiff": 50.0,
+      "amountToday": 215280000.0
     },
     {
       "code": "6515",
       "name": "穎崴",
       "sharesToday": 69.0,
       "sharesDiff": 0.0,
-      "amountToday": 211485000.0
-    },
-    {
-      "code": "1590",
-      "name": "亞德客-KY",
-      "sharesToday": 158.0,
-      "sharesDiff": 80.0,
-      "amountToday": 161160000.0
+      "amountToday": 203895000.0
     },
     {
       "code": "2049",
       "name": "上銀",
       "sharesToday": 350.0,
-      "sharesDiff": 350.0,
-      "amountToday": 133875000.0
+      "sharesDiff": 0.0,
+      "amountToday": 143850000.0
     },
     {
       "code": "4979",
       "name": "華星光",
       "sharesToday": 444.0,
       "sharesDiff": 0.0,
-      "amountToday": 131868000.0
+      "amountToday": 137196000.0
     },
     {
       "code": "2301",
       "name": "光寶科",
       "sharesToday": 592.0,
       "sharesDiff": 0.0,
-      "amountToday": 127576000.0
+      "amountToday": 124912000.0
     },
     {
       "code": "8358",
       "name": "金居",
       "sharesToday": 354.0,
-      "sharesDiff": -300.0,
-      "amountToday": 90270000.0
+      "sharesDiff": 0.0,
+      "amountToday": 85845000.0
     },
     {
       "code": "2002",
       "name": "中鋼",
       "sharesToday": 5163.0,
       "sharesDiff": 0.0,
-      "amountToday": 90610650.0
+      "amountToday": 89836200.0
     },
     {
       "code": "2313",
       "name": "華通",
       "sharesToday": 501.0,
       "sharesDiff": 0.0,
-      "amountToday": 90180000.0
+      "amountToday": 90681000.0
     },
     {
       "code": "6187",
       "name": "萬潤",
       "sharesToday": 121.0,
       "sharesDiff": 0.0,
-      "amountToday": 85305000.0
+      "amountToday": 82401000.0
+    },
+    {
+      "code": "1319",
+      "name": "東陽",
+      "sharesToday": 800.0,
+      "sharesDiff": 800.0,
+      "amountToday": 62080000.0
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "sharesToday": 300.0,
+      "sharesDiff": 300.0,
+      "amountToday": 56850000.0
     },
     {
       "code": "4551",
       "name": "智伸科",
       "sharesToday": 140.0,
       "sharesDiff": 0.0,
-      "amountToday": 17920000.0
+      "amountToday": 18410000.0
     },
     {
       "code": "1560",
       "name": "中砂",
       "sharesToday": 1.0,
       "sharesDiff": 0.0,
-      "amountToday": 623000.0
-    },
-    {
-      "code": "3189",
-      "name": "景碩",
-      "sharesToday": 1.0,
-      "sharesDiff": 0.0,
-      "amountToday": 431000.0
+      "amountToday": 605000.0
     },
     {
       "code": "4958",
       "name": "臻鼎-KY",
       "sharesToday": 1.0,
       "sharesDiff": 0.0,
-      "amountToday": 295000.0
+      "amountToday": 278500.0
     },
     {
       "code": "2382",
       "name": "廣達",
       "sharesToday": 1.0,
       "sharesDiff": 0.0,
-      "amountToday": 285500.0
+      "amountToday": 286500.0
     },
     {
       "code": "2408",
       "name": "南亞科",
       "sharesToday": 1.0,
       "sharesDiff": 0.0,
-      "amountToday": 299500.0
+      "amountToday": 288500.0
     },
     {
       "code": "2637",
       "name": "慧洋-KY",
       "sharesToday": 1.0,
       "sharesDiff": 0.0,
-      "amountToday": 89300.0
+      "amountToday": 89500.0
     },
     {
       "code": "3231",
       "name": "緯創",
       "sharesToday": 1.0,
       "sharesDiff": 0.0,
-      "amountToday": 152500.0
+      "amountToday": 148000.0
     },
     {
       "code": "2360",
       "name": "致茂",
       "sharesToday": 1.0,
       "sharesDiff": 0.0,
-      "amountToday": 1040000.0
+      "amountToday": 952000.0
     },
     {
       "code": "1802",
       "name": "台玻",
       "sharesToday": 1.0,
       "sharesDiff": 0.0,
-      "amountToday": 54000.0
+      "amountToday": 53000.0
     },
     {
       "code": "5347",
       "name": "世界",
       "sharesToday": 1.0,
       "sharesDiff": 0.0,
-      "amountToday": 118500.0
+      "amountToday": 118000.0
     },
     {
       "code": "2481",
       "name": "強茂",
       "sharesToday": 5.0,
       "sharesDiff": 0.0,
-      "amountToday": 462500.0
+      "amountToday": 453000.0
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "sharesToday": 0,
+      "sharesDiff": -1.0,
+      "amountToday": 0
     }
   ]
 }
